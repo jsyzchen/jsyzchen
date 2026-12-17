@@ -1,6 +1,6 @@
 ### Hi, I'm Jsyz Chen 👋
 
-- ⚡ Languages Go / PHP
+- ⚡ Languages Go / PHP / Python
 - 🌱 I’m currently learning AI
 - 📫 How to reach me jsyzchenchen@gmail.com
 
